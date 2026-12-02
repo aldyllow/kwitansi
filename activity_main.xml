@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            style="@style/Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nama Instansi" />
+
+        <EditText
+            android:id="@+id/etInstansi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contoh: CV Maju Jaya"
+            android:inputType="textCapWords"
+            android:singleLine="true" />
+
+        <TextView
+            style="@style/Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Nomor Kwitansi" />
+
+        <EditText
+            android:id="@+id/etNomor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="001"
+            android:inputType="text"
+            android:singleLine="true" />
+
+        <TextView
+            style="@style/Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Tanggal" />
+
+        <EditText
+            android:id="@+id/etTanggal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:cursorVisible="false"
+            android:focusable="false"
+            android:inputType="none"
+            android:singleLine="true" />
+
+        <TextView
+            style="@style/Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Nama Pemberi Dana (Telah terima dari)" />
+
+        <EditText
+            android:id="@+id/etPemberi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama pemberi dana"
+            android:inputType="textCapWords"
+            android:singleLine="true" />
+
+        <TextView
+            style="@style/Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Nama Penerima Dana (yang menandatangani)" />
+
+        <EditText
+            android:id="@+id/etPenerima"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama penerima dana"
+            android:inputType="textCapWords"
+            android:singleLine="true" />
+
+        <TextView
+            style="@style/Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Jumlah Uang (Rp)" />
+
+        <EditText
+            android:id="@+id/etJumlah"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="0"
+            android:inputType="number"
+            android:singleLine="true" />
+
+        <TextView
+            style="@style/Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Untuk Pembayaran" />
+
+        <EditText
+            android:id="@+id/etKeperluan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top"
+            android:hint="Contoh: Pembayaran sewa bulan Desember 2026"
+            android:inputType="textMultiLine|textCapSentences"
+            android:minLines="2" />
+
+        <Button
+            android:id="@+id/btnBuat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Buat Kwitansi" />
+
+        <Button
+            android:id="@+id/btnBersih"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bersihkan Isian" />
+    </LinearLayout>
+</ScrollView>
